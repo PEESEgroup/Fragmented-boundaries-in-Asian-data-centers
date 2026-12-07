@@ -1,0 +1,22 @@
+﻿region,geography,series,fiscal_year,fiscal_account,currency,nominal_amount,population,nominal_per_resident,base_fiscal_year,pct_change_from_base_year
+Batam,Batam,DC cluster,2023,health_department_and_public_hospital_expenditure,IDR,415471314509.99,1256610,330628.68711055,2023,0E-8
+Batam,Batam,DC cluster,2024,health_department_and_public_hospital_expenditure,IDR,492223659284.00,1276930,385474.26975950,2023,16.58827101
+Batam,Batam,DC cluster,2025,health_department_and_public_hospital_expenditure,IDR,534805419208.46,1296960,412353.05576769,2023,24.71786988
+Chonburi (EEC),Chonburi,DC cluster,2023,health_spending,THB,150867801.68,1618066,93.23958459,2023,0E-8
+Chonburi (EEC),Chonburi,DC cluster,2024,health_spending,THB,269007361.95,1635525,164.47768267,2023,76.40327699
+Chonburi (EEC),Chonburi,DC cluster,2025,health_spending,THB,549413510.32,1645985,333.79010764,2023,257.99184338
+Chonburi (EEC),EEC three-province average,Comparator,2023,health_spending,THB,268837971.56,3119798,86.17159558,2023,0E-8
+Chonburi (EEC),EEC three-province average,Comparator,2024,health_spending,THB,435872762.92,3150827,138.33598700,2023,60.53548279
+Chonburi (EEC),EEC three-province average,Comparator,2025,health_spending,THB,882823592.85,3169115,278.57101836,2023,223.27475947
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2020,health_and_sanitation_expenditure,JPY,5063320000,168934,29972.17848390,2020,0E-8
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2021,health_and_sanitation_expenditure,JPY,6810275000,170359,39976.02122576,2020,33.37709585
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2022,health_and_sanitation_expenditure,JPY,6827946000,172798,39514.03372724,2020,31.83570807
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2023,health_and_sanitation_expenditure,JPY,6729248000,173877,38701.19682304,2020,29.12373668
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2024,health_and_sanitation_expenditure,JPY,7046568000,173949,40509.39068348,2020,35.15664437
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2025,health_and_sanitation_expenditure,JPY,7398025000,173952,42529.11722774,2020,41.89531552
+Chiba Prefecture,Other Chiba municipalities,Comparator,2020,health_and_sanitation_expenditure,JPY,236343335000,6153963,38405.06272137,2020,0E-8
+Chiba Prefecture,Other Chiba municipalities,Comparator,2021,health_and_sanitation_expenditure,JPY,295755763000,6140516,48164.64332965,2020,25.41222411
+Chiba Prefecture,Other Chiba municipalities,Comparator,2022,health_and_sanitation_expenditure,JPY,323809857000,6137277,52761.16052771,2020,37.38074303
+Chiba Prefecture,Other Chiba municipalities,Comparator,2023,health_and_sanitation_expenditure,JPY,272419676000,6136281,44394.91542190,2020,15.59651847
+Chiba Prefecture,Other Chiba municipalities,Comparator,2024,health_and_sanitation_expenditure,JPY,274238688000,6137630,44681.52821203,2020,16.34280755
+Chiba Prefecture,Other Chiba municipalities,Comparator,2025,health_and_sanitation_expenditure,JPY,302601823000,6139796,49285.32202047,2020,28.33027348

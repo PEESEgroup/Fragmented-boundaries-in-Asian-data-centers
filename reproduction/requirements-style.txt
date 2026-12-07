@@ -1,0 +1,8 @@
+# Install this narrow plotting overlay with pip --no-deps.
+cnsplots==0.8.0
+num2tex==0.8
+statannotations==0.7.2
+palettable==3.3.3
+statsmodels==0.15.0
+patsy==1.0.3
+lxml==6.1.3

@@ -1,0 +1,13 @@
+project_id,project_name,provider_id,provider_assignment_tier,approximate_provider_assignment,phase_count,addition_phase_count,water_2026_MLD,water_2030_MLD,water_change_MLD
+P043,NT Nonthaburi 1,MWA,potential_service_area_match,False,1,0,0.02652,0.02652,0.0
+P044,NT Nonthaburi 2,MWA,potential_service_area_match,False,1,0,0.02652,0.02652,0.0
+P046,NT Ngamwongwan candidate,MWA,potential_service_area_match,False,3,3,0.0,0.0077417999999999,0.0077417999999999
+P052,True / Arise East Bangna campus,MWA,potential_service_area_match,False,1,0,0.0468,0.0468,0.0
+P053,True / Arise North Muang Thong campus,MWA,potential_service_area_match,False,1,0,0.0936,0.0936,0.0
+P054,True / Arise seventh Northern Bangkok DC,MWA,potential_service_area_match,False,1,1,0.0,0.04212,0.04212
+P060,Etix Bangkok campus / Bang Chalong,MWA,potential_service_area_match,False,3,2,0.09179999999999999,0.3650399999999999,0.2732399999999999
+P061,GSA Data Center 01 / GSA NEXT01,MWA,potential_service_area_match,False,1,0,0.3993600000000001,0.3993600000000001,0.0
+P065,Evolution TH02 Samut Prakan,MWA,potential_service_area_match,False,2,2,0.0,0.864,0.864
+P069,Bridge BKK01 / former WHA Bang Phli,MWA,potential_service_area_match,False,1,0,0.0850199999999999,0.0850199999999999,0.0
+P072,Equinix BK1 / Bangkok IBX program,MWA,potential_service_area_match,False,3,3,0.0,0.1670039999999999,0.1670039999999999
+P075,JasTel Pak Kret / Jasmine Tower,MWA,potential_service_area_match,False,1,0,0.02028,0.02028,0.0

@@ -1,0 +1,25 @@
+﻿region,geography,series,fiscal_year,fiscal_account,currency,nominal_amount,population,nominal_per_resident,base_fiscal_year,pct_change_from_base_year
+Batam,Batam,DC cluster,2022,social_protection,IDR,35969425749.00,1236010,29101.24169626,2022,0E-8
+Batam,Batam,DC cluster,2023,social_protection,IDR,40213310983.00,1256610,32001.42524968,2022,9.96584126
+Batam,Batam,DC cluster,2024,social_protection,IDR,31778230854.00,1276930,24886.43140501,2022,-14.48326616
+Batam,Four-jurisdiction average,Comparator,2022,social_protection,IDR,91489273007.00,1889570,48418.03849924,2022,0E-8
+Batam,Four-jurisdiction average,Comparator,2023,social_protection,IDR,102208601131.00,1917940,53290.82303461,2022,10.06398583
+Batam,Four-jurisdiction average,Comparator,2024,social_protection,IDR,81821052519.00,1945890,42048.13865069,2022,-13.15604689
+Chonburi (EEC),Chonburi,DC cluster,2023,welfare_spending,THB,15662744.35,1618066,9.67991686,2023,0E-8
+Chonburi (EEC),Chonburi,DC cluster,2024,welfare_spending,THB,17153390.51,1635525,10.48800264,2023,8.34806527
+Chonburi (EEC),Chonburi,DC cluster,2025,welfare_spending,THB,16437617.97,1645985,9.98649318,2023,3.16713793
+Chonburi (EEC),EEC three-province average,Comparator,2023,welfare_spending,THB,16993092.35,3119798,5.44685661,2023,0E-8
+Chonburi (EEC),EEC three-province average,Comparator,2024,welfare_spending,THB,23035312.51,3150827,7.31087823,2023,34.22196973
+Chonburi (EEC),EEC three-province average,Comparator,2025,welfare_spending,THB,18249309.58,3169115,5.75848765,2023,5.72130060
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2020,welfare_expenditure,JPY,22436369000,168934,132811.44707401,2020,0E-8
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2021,welfare_expenditure,JPY,27416764000,170359,160935.22502480,2020,21.17571834
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2022,welfare_expenditure,JPY,25807372000,172798,149349.94617993,2020,12.45261570
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2023,welfare_expenditure,JPY,27771437000,173877,159718.86448466,2020,20.25986314
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2024,welfare_expenditure,JPY,30309575000,173949,174244.03129653,2020,31.19654603
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2025,welfare_expenditure,JPY,31643920000,173952,181911.79175865,2020,36.96996439
+Chiba Prefecture,Other Chiba municipalities,Comparator,2020,welfare_expenditure,JPY,928748263000,6153963,150918.72716817,2020,0E-8
+Chiba Prefecture,Other Chiba municipalities,Comparator,2021,welfare_expenditure,JPY,1072156506000,6140516,174603.64992128,2020,15.69382621
+Chiba Prefecture,Other Chiba municipalities,Comparator,2022,welfare_expenditure,JPY,1040924616000,6137277,169606.91459747,2020,12.38294795
+Chiba Prefecture,Other Chiba municipalities,Comparator,2023,welfare_expenditure,JPY,1106395679000,6136281,180303.94615240,2020,19.47088975
+Chiba Prefecture,Other Chiba municipalities,Comparator,2024,welfare_expenditure,JPY,1167546030000,6137630,190227.50312417,2020,26.04632089
+Chiba Prefecture,Other Chiba municipalities,Comparator,2025,welfare_expenditure,JPY,1216074058000,6139796,198064.24480553,2020,31.23901090

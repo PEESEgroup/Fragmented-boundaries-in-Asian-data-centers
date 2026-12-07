@@ -1,0 +1,8 @@
+area,reference_period,reference_measure,reported_volume_m3,period_days,scope,source_url
+Singapore,CY2024,Potable and NEWater sales,665900000,366,PUB reported national sales,https://www.pub.gov.sg/-/media/PUB/Publications/Report/PDF/PUBASR-202526-PDFA.pdf#page=48
+Greater Johor Bahru,2024 to May statement,Mean monthly water use,27179240,30.5,Johor Bahru and Kulai district totals using a standard CY2024 month,https://dewannegeri.johor.gov.my/wp-content/uploads/2024/05/SOALAN-JAWAPAN-YANG-TIDAK-HABIS-DIJAWAB-PADA-HARI-AHAD-12-MEI-2024.pdf#page=41
+Batam SPAM,CY2024,Water distributed,102137062,366,Batam municipal statistics,https://bappeda.batam.go.id/wp-content/uploads/sites/50/2026/01/BUKU-PROFIL-KOTA-BATAM-FINAL-CETAK-EDISI-2-1.pdf#page=89
+Bangkok core,CY2024,MWA billed consumption,948791559,366,Bangkok Metropolitan Administration (province code 10),https://opendata.mwa.co.th/dataset/cus_consumption/resource/a178a18a-d4d4-45e1-baa3-a052adb12861
+Bangkok fringe,CY2024,MWA billed consumption,445175128,366,Samut Prakan and Nonthaburi (province codes 11 and 12),https://opendata.mwa.co.th/dataset/cus_consumption/resource/a178a18a-d4d4-45e1-baa3-a052adb12861
+Tokyo 23 wards,FY2024,Metered assessed use,1073894141,365,Tokyo Waterworks ward district,https://www.waterworks.metro.tokyo.lg.jp/documents/d/waterworks/104014013-r06_1-5-1#page=1
+Chiba Prefectural Waterworks,FY2024,Billed water,303629944,365,Chiba Prefectural Waterworks service area,https://www.pref.chiba.lg.jp/suidou/souki/zigyougaiyou/toukei-r6.html

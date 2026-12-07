@@ -1,0 +1,17 @@
+geography,zone,source_geographies,capacity_MW,construction_MW,planned_MW,total_capacity_MW
+Singapore,core,Singapore,1315.3689921042271,97.5,317.0,1729.8689921042271
+Johor / Kulai,non-core,Johor / Kulai,437.0,148.0,2879.8,3464.8
+Johor / Johor Bahru,non-core,Johor / Johor Bahru,1015.2593333333336,854.0,2882.974,4752.233333333334
+Johor / Other,non-core,Johor / Other,0.0,0.0,0.0,0.0
+Batam,non-core,Batam,83.1852,302.0,1450.0,1835.1852
+Indonesia / Others,non-core,Bintan; Karimun; Tanjungpinang,,,,
+Bangkok,core,Bangkok,65.19,66.9,75.0,207.09
+Other,non-core,Other,10.7,0.0,7.5,18.2
+Chonburi,non-core,Chonburi,27.38571428571429,74.5,1116.7380952380952,1218.6238095238095
+Chachoengsao,non-core,Chachoengsao,4.2,0.0,200.0,204.2
+Rayong,non-core,Rayong,0.0,155.0,962.0,1117.0
+Tokyo / 23 wards,core,Tokyo / 23 wards,495.0499076666667,81.0,44.0,620.0499076666667
+Tokyo / Other,non-core,Tokyo / Other,304.58401684493333,37.5,480.5,822.5840168449333
+Chiba,non-core,Chiba,458.9570833333333,143.78666666666666,834.08,1436.82375
+Kanagawa,non-core,Kanagawa,179.6485,0.0,30.0,209.6485
+Saitama,non-core,Saitama,63.02425,0.0,128.0,191.02425

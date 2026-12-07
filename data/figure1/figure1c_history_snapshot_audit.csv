@@ -1,0 +1,6 @@
+city,region,history_sum_at_cutoff_mw,snapshot_operating_mw,snapshot_minus_history_mw,treatment
+singapore,REG_SJB,1315.368992104227,1315.3689921042271,2.2737367544323206e-13,History and snapshot reconcile; dated nominal reconstruction joins the snapshot without a scope jump
+johor,REG_SJB,1452.2593333333334,1452.2593333333334,0.0,History and snapshot reconcile; dated nominal reconstruction joins the snapshot without a scope jump
+batam,REG_SJB,83.18520000000001,83.18520000000001,0.0,History and snapshot reconcile; dated nominal reconstruction joins the snapshot without a scope jump
+bangkok,TH_BANGKOK,241.99238095238098,241.99238095238098,0.0,History and snapshot reconcile; dated nominal reconstruction joins the snapshot without a scope jump
+tokyo,JP_TOKYO,1501.2637578449335,1501.2637578449335,0.0,History and snapshot reconcile; dated nominal reconstruction joins the snapshot without a scope jump

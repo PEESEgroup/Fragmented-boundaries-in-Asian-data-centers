@@ -1,0 +1,15 @@
+lane,region,utility,series_id,before_mean,after_mean,difference,percent_change,currency,unit,member_count,member_series_ids,spatial_aggregation,partial_coverage,display_delta
+0,Singapore,electricity,SG_E,0.3139803921568661,0.3073466960352437,-0.0066336961216223456,-2.1127740098840695,SGD,SGD/kWh,1,"[""SG_E""]",single supplier,False,−2.11%
+1,Johor,electricity,JH_E,0.2366666666666688,0.2239158100832129,-0.0127508565834559,-5.38768588033343,MYR,MYR/kWh,1,"[""JH_E""]",single supplier,False,−5.39%
+2,Batam,electricity,BT_E,1469.095303967161,1534.0696999999932,64.97439603283215,4.422748875268648,IDR,IDR/kWh,1,"[""BT_E""]",single supplier,True,+4.42%†
+3,Bangkok,electricity,TH_MEA_PEA_electricity,4.6620184678522545,4.250125648556058,-0.41189281929619614,-8.835074810116552,THB,THB/kWh,1,"[""TH_MEA_PEA_electricity""]",single supplier,False,−8.84%
+4,Bangkok–EEC,electricity,TH_MEA_PEA_electricity,4.6620184678522545,4.250125648556058,-0.41189281929619614,-8.835074810116552,THB,THB/kWh,1,"[""TH_MEA_PEA_electricity""]",single supplier,False,−8.84%
+5,Tokyo 23 wards,electricity,TK_TEPCO_electricity,30.059973998960015,32.2633781763828,2.2034041774227866,7.330026890572221,JPY,JPY/kWh,1,"[""TK_TEPCO_electricity""]",single supplier,True,+7.33%†
+6,Greater Tokyo,electricity,TK_TEPCO_electricity,30.059973998960015,32.2633781763828,2.2034041774227866,7.330026890572221,JPY,JPY/kWh,1,"[""TK_TEPCO_electricity""]",single supplier,True,+7.33%†
+0,Singapore,water,SG_W,60.99058823529493,69.65568281938252,8.66509458408759,14.207265145006662,SGD,SGD/month,1,"[""SG_W""]",single supplier,False,+14.21%
+1,Johor,water,JH_W,18.29138166894665,21.0,2.7086183310533514,14.808166928427191,MYR,MYR/month,1,"[""JH_W""]",single supplier,False,+14.81%
+2,Batam,water,BT_W,58300.0,58300.0,0.0,0.0,IDR,IDR/month,1,"[""BT_W""]",single supplier,True,0%†
+3,Bangkok,water,TH_MWA_water,211.85999999999828,211.8599999999992,0.0,0.0,THB,THB/month,1,"[""TH_MWA_water""]",single supplier,False,0%
+4,Bangkok–EEC,water,water_equal_supplier_mean,226.48333333333275,226.48333333333315,0.0,0.0,THB,THB/month,3,"[""TH_Klaeng_water"", ""TH_MWA_water"", ""TH_PWA_water""]",equal-weight arithmetic mean of supplier period means,False,0%
+5,Tokyo 23 wards,water,TK_Tokyo_water,2816.0,2816.0,0.0,0.0,JPY,JPY/month,1,"[""TK_Tokyo_water""]",single supplier,False,0%
+6,Greater Tokyo,water,water_equal_supplier_mean,3274.6,3315.751248164464,41.15124816446405,1.2566801491621589,JPY,JPY/month,5,"[""TK_Akishima_water"", ""TK_Chiba_water"", ""TK_Inzai_water"", ""TK_Nagatogawa_water"", ""TK_Tokyo_water""]",equal-weight arithmetic mean of supplier period means,False,+1.26%

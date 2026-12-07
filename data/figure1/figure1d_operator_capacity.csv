@@ -1,0 +1,43 @@
+region,operator_brand,display_order,location,location_label,stage,capacity_mw,phase_ids,project_ids,zero_basis
+REG_SJB,AirTrunk,0,singapore,Singapore,operating,78.0,AUDP-SGP027-00,SGP027,
+REG_SJB,AirTrunk,0,singapore,Singapore,construction,35.0,AUDP-SGP050-00,SGP050,
+REG_SJB,AirTrunk,0,singapore,Singapore,planned,67.0,AUDP-SGP050-01;AUDP-SGP064-00;AUDP-SGP064-01,SGP050;SGP064,
+REG_SJB,AirTrunk,0,johor,Johor,operating,50.0,AUDP-JHP003-00,JHP003,
+REG_SJB,AirTrunk,0,johor,Johor,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,AirTrunk,0,johor,Johor,planned,650.0,AUDP-JHP003-01;AUDP-JHP003-02;AUDP-JHP004-00;AUDP-JHP004-01;AUDP-JHP004-02;AUDP-JHP026-00;AUDP-JHP026-01;AUDP-JHP026-02,JHP003;JHP004;JHP026,
+REG_SJB,AirTrunk,0,batam,Batam,operating,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,AirTrunk,0,batam,Batam,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,AirTrunk,0,batam,Batam,planned,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,Princeton Digital Group,1,singapore,Singapore,operating,14.6888,AUDP-SGP028-00;AUDP-SGP030-00,SGP028;SGP030,
+REG_SJB,Princeton Digital Group,1,singapore,Singapore,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,Princeton Digital Group,1,singapore,Singapore,planned,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,Princeton Digital Group,1,johor,Johor,operating,100.0,AUDP-JHP001-00,JHP001,
+REG_SJB,Princeton Digital Group,1,johor,Johor,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,Princeton Digital Group,1,johor,Johor,planned,400.0,AUDP-JHP001-01;AUDP-JHP001-02;AUDP-JHP025-00;AUDP-JHP025-01;AUDP-JHP025-02,JHP001;JHP025,
+REG_SJB,Princeton Digital Group,1,batam,Batam,operating,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+REG_SJB,Princeton Digital Group,1,batam,Batam,construction,24.0,BPH004-P1,BPP004,
+REG_SJB,Princeton Digital Group,1,batam,Batam,planned,72.0,BPH004-B2;BPH004-B3;BPH004-B4,BPP004,
+TH_BANGKOK,Arise IDC,0,core,Core,operating,9.0,AUDP-P041-00;AUDP-P042-00,P041;P042,
+TH_BANGKOK,Arise IDC,0,core,Core,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+TH_BANGKOK,Arise IDC,0,core,Core,planned,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+TH_BANGKOK,Arise IDC,0,noncore,Non-core,operating,9.0,AUDP-P052-00;AUDP-P053-00,P052;P053,
+TH_BANGKOK,Arise IDC,0,noncore,Non-core,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+TH_BANGKOK,Arise IDC,0,noncore,Non-core,planned,254.5,AUDP-P054-00;AUDP-P055-00;AUDP-P055-01;AUDP-P055-02,P054;P055,
+TH_BANGKOK,NTT DATA GDC,1,core,Core,operating,1.6,AUDP-P014-00,P014,
+TH_BANGKOK,NTT DATA GDC,1,core,Core,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+TH_BANGKOK,NTT DATA GDC,1,core,Core,planned,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+TH_BANGKOK,NTT DATA GDC,1,noncore,Non-core,operating,5.7,AUDP-P056-00,P056,
+TH_BANGKOK,NTT DATA GDC,1,noncore,Non-core,construction,7.0,AUDP-P057-00,P057,
+TH_BANGKOK,NTT DATA GDC,1,noncore,Non-core,planned,87.66666666666667,AUDP-P057-01;AUDP-P058-00;AUDP-P058-01;AUDP-P058-02;AUDP-P059-00;AUDP-P059-01,P057;P058;P059,
+JP_TOKYO,Colt DCS,0,core,Core,operating,10.43675,AUDP-T036-00;AUDP-T037-00,T036;T037,
+JP_TOKYO,Colt DCS,0,core,Core,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+JP_TOKYO,Colt DCS,0,core,Core,planned,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+JP_TOKYO,Colt DCS,0,noncore,Non-core,operating,54.8,AUDP-T008-00,T008,
+JP_TOKYO,Colt DCS,0,noncore,Non-core,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+JP_TOKYO,Colt DCS,0,noncore,Non-core,planned,127.2,AUDP-T008-01;AUDP-T008-02;AUDP-T062-00;AUDP-T062-01;AUDP-T063-00;AUDP-T063-01,T008;T062;T063,
+JP_TOKYO,Equinix,1,core,Core,operating,77.0385,AUDP-J014-00;AUDP-J015-00;AUDP-J016-00;AUDP-J017-00;AUDP-J018-00;AUDP-J019-00;AUDP-J020-00;AUDP-J021-00;AUDP-J022-00;AUDP-J023-00;AUDP-J024-00;AUDP-J027-00,J014;J015;J016;J017;J018;J019;J020;J021;J022;J023;J024;J027,
+JP_TOKYO,Equinix,1,core,Core,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+JP_TOKYO,Equinix,1,core,Core,planned,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+JP_TOKYO,Equinix,1,noncore,Non-core,operating,54.0,AUDP-J025-00;AUDP-J026-00,J025;J026,
+JP_TOKYO,Equinix,1,noncore,Non-core,construction,0.0,,,no included capacity in selected snapshot; not an exhaustive absence claim
+JP_TOKYO,Equinix,1,noncore,Non-core,planned,72.0,AUDP-J025-01;AUDP-J026-01;AUDP-D074-00;AUDP-D074-01,D074;J025;J026,

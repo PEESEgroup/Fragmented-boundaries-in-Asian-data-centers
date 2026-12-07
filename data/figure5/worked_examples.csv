@@ -1,0 +1,16 @@
+case,capacity_reference,flow_unit,capacity,baseline_demand,incremental_dc_demand,shock_value,shock_unit,rule,supply_available,dc_reduced_before_allocation,system_shortfall_before_allocation,resident_unserved_demand_pct
+Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,0.0,10.0,%,no_expansion,1146.69,0.0,0.0,0.0
+Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,39.977601235551006,10.0,%,proportional_no_dc_reduction,1146.69,0.0,22.38760124,1.91497991
+Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,39.977601235551006,10.0,%,proportional_50pct_dc_reducible,1146.69,19.98880062,2.39880062,0.20875677
+Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,39.977601235551006,10.0,%,proportional_100pct_dc_reducible,1146.69,22.38760124,0.0,0.0
+Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,39.977601235551006,10.0,%,ideal_residential_priority,1146.69,0.0,22.38760124,0.0
+Batam–Bintan,Mar 2026,MW,880.8,761.0,0.0,50.0,MW,no_expansion,830.8,0.0,0.0,0.0
+Batam–Bintan,Mar 2026,MW,880.8,761.0,75.0,50.0,MW,proportional_no_dc_reduction,830.8,0.0,5.2,0.62200957
+Batam–Bintan,Mar 2026,MW,880.8,761.0,75.0,50.0,MW,proportional_50pct_dc_reducible,830.8,5.2,0.0,0.0
+Batam–Bintan,Mar 2026,MW,880.8,761.0,75.0,50.0,MW,proportional_100pct_dc_reducible,830.8,5.2,0.0,0.0
+Batam–Bintan,Mar 2026,MW,880.8,761.0,75.0,50.0,MW,ideal_residential_priority,830.8,0.0,5.2,0.0
+Batam–Bintan,Oct 2026,MW,930.0,780.0,0.0,50.0,MW,no_expansion,880.0,0.0,0.0,0.0
+Batam–Bintan,Oct 2026,MW,930.0,780.0,75.0,50.0,MW,proportional_no_dc_reduction,880.0,0.0,0.0,0.0
+Batam–Bintan,Oct 2026,MW,930.0,780.0,75.0,50.0,MW,proportional_50pct_dc_reducible,880.0,0.0,0.0,0.0
+Batam–Bintan,Oct 2026,MW,930.0,780.0,75.0,50.0,MW,proportional_100pct_dc_reducible,880.0,0.0,0.0,0.0
+Batam–Bintan,Oct 2026,MW,930.0,780.0,75.0,50.0,MW,ideal_residential_priority,880.0,0.0,0.0,0.0

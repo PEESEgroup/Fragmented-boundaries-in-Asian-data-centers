@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the article and the repository revision used in your analysis."
+title: "Fragmented boundaries shape fiscal and utility stakes in Asian data centers"
+type: software
+authors:
+  - family-names: Zhuo
+    given-names: Yue
+  - family-names: You
+    given-names: Fengqi
+repository-code: "https://github.com/PEESEgroup/Fragmented-boundaries-in-Asian-data-centers"

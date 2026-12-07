@@ -1,0 +1,7 @@
+cohort,system,start,end,site_entries,increment_events,nominal_it_mw,reported_event_clock_mw,analyst_timed_mw,other_clock_mw
+fig2_selected,SJB,2023-01-01,2025-12-31,8,10,327.79999999999995,142.6,150.0,35.2
+fig2_selected,BMR–EEC,2023-01-01,2025-12-31,2,2,38.266666666666666,25.6,0.0,12.666666666666666
+fig2_selected,Greater Tokyo,2023-01-01,2025-12-31,6,6,196.8,196.8,0.0,0.0
+fig1_regional_inventory,SJB,2023-01-01,2025-12-31,14,19,834.6,198.8,458.2,177.6
+fig1_regional_inventory,BMR–EEC,2023-01-01,2025-12-31,3,3,39.96666666666667,25.6,0.0,14.366666666666665
+fig1_regional_inventory,Greater Tokyo,2023-01-01,2025-12-31,9,10,309.73333333333335,196.8,99.6,13.333333333333334

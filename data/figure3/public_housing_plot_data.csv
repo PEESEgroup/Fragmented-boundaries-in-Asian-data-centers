@@ -1,0 +1,25 @@
+﻿region,geography,series,fiscal_year,fiscal_account,currency,nominal_amount,population,nominal_per_resident,base_fiscal_year,pct_change_from_base_year
+Batam,Batam,DC cluster,2022,housing_public_facilities,IDR,184447176863.99,1236010,149227.90014967,2022,0E-8
+Batam,Batam,DC cluster,2023,housing_public_facilities,IDR,140476947002.00,1256610,111790.40991397,2022,-25.08746032
+Batam,Batam,DC cluster,2024,housing_public_facilities,IDR,188461652883.00,1276930,147589.65086810,2022,-1.09781702
+Batam,Four-jurisdiction average,Comparator,2022,housing_public_facilities,IDR,390130113418.55,1889570,206465.02295154,2022,0E-8
+Batam,Four-jurisdiction average,Comparator,2023,housing_public_facilities,IDR,301419233073.00,1917940,157157.80111630,2022,-23.88163435
+Batam,Four-jurisdiction average,Comparator,2024,housing_public_facilities,IDR,314310318120.00,1945890,161525.22399519,2022,-21.76630129
+Chonburi (EEC),Chonburi,DC cluster,2023,housing_community_spending,THB,65987773.53,1618066,40.78188005,2023,0E-8
+Chonburi (EEC),Chonburi,DC cluster,2024,housing_community_spending,THB,28793869.87,1635525,17.60527651,2023,-56.83064025
+Chonburi (EEC),Chonburi,DC cluster,2025,housing_community_spending,THB,20489401.30,1645985,12.44810937,2023,-69.47637197
+Chonburi (EEC),EEC three-province average,Comparator,2023,housing_community_spending,THB,221697117.89,3119798,71.06136932,2023,0E-8
+Chonburi (EEC),EEC three-province average,Comparator,2024,housing_community_spending,THB,205323202.97,3150827,65.16486083,2023,-8.29776930
+Chonburi (EEC),EEC three-province average,Comparator,2025,housing_community_spending,THB,274236122.70,3169115,86.53397643,2023,21.77358423
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2020,municipal_housing_expenditure,JPY,20697000,168934,122.51530183,2020,0E-8
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2021,municipal_housing_expenditure,JPY,8063000,170359,47.32946308,2020,-61.36852918
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2022,municipal_housing_expenditure,JPY,2121000,172798,12.27444762,2020,-89.98129422
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2023,municipal_housing_expenditure,JPY,2870000,173877,16.50592085,2020,-86.52746179
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2024,municipal_housing_expenditure,JPY,2267000,173949,13.03255552,2020,-89.36250793
+Chiba Prefecture,Inzai and Shiroi,DC cluster,2025,municipal_housing_expenditure,JPY,9017000,173952,51.83613870,2020,-57.69006979
+Chiba Prefecture,Other Chiba municipalities,Comparator,2020,municipal_housing_expenditure,JPY,9680265000,6153963,1573.01319491,2020,0E-8
+Chiba Prefecture,Other Chiba municipalities,Comparator,2021,municipal_housing_expenditure,JPY,9046951000,6140516,1473.32097172,2020,-6.33765969
+Chiba Prefecture,Other Chiba municipalities,Comparator,2022,municipal_housing_expenditure,JPY,8768904000,6137277,1428.79390974,2020,-9.16834554
+Chiba Prefecture,Other Chiba municipalities,Comparator,2023,municipal_housing_expenditure,JPY,8010340000,6136281,1305.40632021,2020,-17.01237317
+Chiba Prefecture,Other Chiba municipalities,Comparator,2024,municipal_housing_expenditure,JPY,8682141000,6137630,1414.57549575,2020,-10.07224222
+Chiba Prefecture,Other Chiba municipalities,Comparator,2025,municipal_housing_expenditure,JPY,8672423000,6139796,1412.49367243,2020,-10.20458843

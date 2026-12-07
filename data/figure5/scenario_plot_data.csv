@@ -1,0 +1,24 @@
+panel,display_rule,case,capacity_reference,flow_unit,capacity,baseline_demand,incremental_dc_demand,shock_value,shock_unit,rule,supply_available,dc_reduced_before_allocation,system_shortfall_before_allocation,resident_unserved_demand_pct
+c,No DC expansion,Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,0.0,10.0,%,no_expansion,1146.69,0.0,0.0,0.0
+c,"Expansion, proportional cuts",Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,39.977601235551006,10.0,%,proportional_no_dc_reduction,1146.69,0.0,22.38760124,1.91497991
+c,"Expansion, up to 50% DC cut",Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,39.977601235551006,10.0,%,proportional_50pct_dc_reducible,1146.69,19.98880062,2.39880062,0.20875677
+c,"Expansion, residents first",Greater Johor Bahru,Jan-Jul 2025,ML/day,1274.1,1129.1,39.977601235551006,10.0,%,ideal_residential_priority,1146.69,0.0,22.38760124,0.0
+c,No DC expansion,Chiba Prefectural Waterworks,FY2025,ML/day,1266.0,1019.459,0.0,10.0,%,no_expansion,1139.4,0.0,0.0,0.0
+c,"Expansion, proportional cuts",Chiba Prefectural Waterworks,FY2025,ML/day,1266.0,1019.459,0.7429142328000005,10.0,%,proportional_no_dc_reduction,1139.4,0.0,0.0,0.0
+c,"Expansion, up to 50% DC cut",Chiba Prefectural Waterworks,FY2025,ML/day,1266.0,1019.459,0.7429142328000005,10.0,%,proportional_50pct_dc_reducible,1139.4,0.0,0.0,0.0
+c,"Expansion, residents first",Chiba Prefectural Waterworks,FY2025,ML/day,1266.0,1019.459,0.7429142328000005,10.0,%,ideal_residential_priority,1139.4,0.0,0.0,0.0
+c,No DC expansion,Bangkok fringe (MWA),FY2024,ML/day,6320,5568.579234972678,0.0,10.0,%,no_expansion,5688.0,0.0,0.0,0.0
+c,"Expansion, proportional cuts",Bangkok fringe (MWA),FY2024,ML/day,6320,5568.579234972678,1.3541057999999997,10.0,%,proportional_no_dc_reduction,5688.0,0.0,0.0,0.0
+c,"Expansion, up to 50% DC cut",Bangkok fringe (MWA),FY2024,ML/day,6320,5568.579234972678,1.3541057999999997,10.0,%,proportional_50pct_dc_reducible,5688.0,0.0,0.0,0.0
+c,"Expansion, residents first",Bangkok fringe (MWA),FY2024,ML/day,6320,5568.579234972678,1.3541057999999997,10.0,%,ideal_residential_priority,5688.0,0.0,0.0,0.0
+c,No DC expansion,Batam SPAM,Sep 2026,ML/day,326.59200000000004,319.68,0.0,10.0,%,no_expansion,293.9328,0.0,25.7472,8.05405405
+c,"Expansion, proportional cuts",Batam SPAM,Sep 2026,ML/day,326.59200000000004,319.68,3.7269782956947255,10.0,%,proportional_no_dc_reduction,293.9328,0.0,29.4741783,9.11364945
+c,"Expansion, up to 50% DC cut",Batam SPAM,Sep 2026,ML/day,326.59200000000004,319.68,3.7269782956947255,10.0,%,proportional_50pct_dc_reducible,293.9328,1.86348915,27.61068915,8.58692217
+d,No DC expansion,Batam–Bintan,Mar 2026,MW,880.8,761.0,0.0,50.0,MW,no_expansion,830.8,0.0,0.0,0.0
+d,"Expansion, proportional cuts",Batam–Bintan,Mar 2026,MW,880.8,761.0,75.0,50.0,MW,proportional_no_dc_reduction,830.8,0.0,5.2,0.62200957
+d,"Expansion, up to 50% DC cut",Batam–Bintan,Mar 2026,MW,880.8,761.0,75.0,50.0,MW,proportional_50pct_dc_reducible,830.8,5.2,0.0,0.0
+d,"Expansion, residents first",Batam–Bintan,Mar 2026,MW,880.8,761.0,75.0,50.0,MW,ideal_residential_priority,830.8,0.0,5.2,0.0
+d,No DC expansion,Batam–Bintan,Oct 2026,MW,930.0,780.0,0.0,50.0,MW,no_expansion,880.0,0.0,0.0,0.0
+d,"Expansion, proportional cuts",Batam–Bintan,Oct 2026,MW,930.0,780.0,75.0,50.0,MW,proportional_no_dc_reduction,880.0,0.0,0.0,0.0
+d,"Expansion, up to 50% DC cut",Batam–Bintan,Oct 2026,MW,930.0,780.0,75.0,50.0,MW,proportional_50pct_dc_reducible,880.0,0.0,0.0,0.0
+d,"Expansion, residents first",Batam–Bintan,Oct 2026,MW,930.0,780.0,75.0,50.0,MW,ideal_residential_priority,880.0,0.0,0.0,0.0

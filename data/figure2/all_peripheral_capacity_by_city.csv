@@ -1,0 +1,9 @@
+as_of,system,city,stage,nominal_it_mw,n_phase_records,n_inventory_site_ids,n_canonical_site_or_portfolio_ids,reported_nominal_mw,conversion_or_analogue_mw,area_derived_mw,unsplit_portfolio_mw
+2026-10-15,SJB,batam,operating,83.18520000000002,10,10,10,78.4,4.7852,0.0,0.0
+2026-10-15,SJB,johor,operating,1452.2593333333334,18,18,17,1438.526,13.733333333333334,0.0,789.0
+2026-10-15,SJB,batam,construction,302.0,5,4,4,302.0,0.0,0.0,0.0
+2026-10-15,SJB,johor,construction,1002.0,9,7,7,1002.0,0.0,0.0,616.0
+2026-10-15,BMR–EEC,bangkok,operating,176.80238095238096,17,17,17,112.45,64.35238095238095,5.7,73.0
+2026-10-15,BMR–EEC,bangkok,construction,295.05,9,9,9,288.0,7.05,0.0,47.0
+2026-10-15,Greater Tokyo,tokyo,operating,1006.2138501782667,63,63,63,468.3,537.9138501782667,339.8865585116,0.0
+2026-10-15,Greater Tokyo,tokyo,construction,181.28666666666666,9,8,8,174.62,6.666666666666667,0.0,0.0

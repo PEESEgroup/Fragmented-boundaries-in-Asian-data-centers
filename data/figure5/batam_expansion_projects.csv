@@ -1,0 +1,20 @@
+project_id,project_name,provider_id,provider_assignment_tier,approximate_provider_assignment,phase_count,addition_phase_count,water_2026_MLD,water_2030_MLD,water_change_MLD,model_shared_system
+BPP002,Golden Digital Gateway,BATAM,public_local_geographic_proxy_with_independent_alternative,True,2,1,0.016224000000000006,0.261864,0.24563999999999997,NONGSA_KABIL
+BPP003,NeutraDC Nxera Batam — Kabil campus,BATAM,public_local_geographic_proxy_with_independent_alternative,True,3,3,0.0,0.486,0.486,NONGSA_KABIL
+BPP004,Princeton Digital Group BT1,BATAM,public_local_geographic_proxy_with_independent_alternative,True,4,4,0.0,0.3283199999999999,0.3283199999999999,NONGSA_KABIL
+BPP005,BW Digital NDP1,BATAM,public_local_geographic_proxy_with_independent_alternative,True,5,5,0.0,0.14610240000000005,0.14610240000000005,NONGSA_KABIL
+BPP007,Range IDC / Equator Gate System Batam,BATAM,public_local_geographic_proxy_with_independent_alternative,True,3,3,0.0,0.0,0.0,NONGSA_KABIL
+BPP008,Altiva Identity Datacenter,BATAM,public_local_geographic_proxy_with_independent_alternative,True,2,2,0.0,0.0,0.0,NONGSA_KABIL
+BPP009,Racks Central RCBI Batam,BATAM,public_local_geographic_proxy_with_independent_alternative,True,3,3,0.0,0.0,0.0,NONGSA_KABIL
+BPP010,GDC SDN Batam — operator-listed development,BATAM,public_local_geographic_proxy_with_independent_alternative,True,3,3,0.0,0.16405076106983116,0.16405076106983116,
+BPP011,Quantum AI — Worldvuer iByond / Tunas Prima announced project,BATAM,public_local_geographic_proxy_with_independent_alternative,True,2,2,0.0,0.0,0.0,
+BPP012,IDC Indonesia Batam,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.003744000000000001,0.003744000000000001,0.0,
+BPP013,Nusantara Data Center — Moratelindo Batam,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.0014976,0.0014976,0.0,
+BPP014,neuCentrIX Batam Center,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.0014976,0.0014976,0.0,
+BPP015,SEAX Batam — DC/CLS service scope pending,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.003744000000000001,0.003744000000000001,0.0,
+BPP016,OMNI Data Center BTM1,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.003744000000000001,0.003744000000000001,0.0,
+BPP017,Neuviz Batam — colocation facility candidate,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.000521664,0.000521664,0.0,
+BPP024,SM+ Batam SME14,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.001248,0.001248,0.0,
+BPP026,BP Batam / PDSI Data Center — IT Centre,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,0.00267696,0.00267696,0.0,
+BPP001,DayOne Nongsa Digital Park campus,BATAM,public_local_geographic_proxy_with_independent_alternative,True,1,0,1.12582834700086,1.1534400000000002,0.027611652999140146,NONGSA_KABIL
+BPP006,DayOne second campus — Kabil,BATAM,public_local_geographic_proxy_with_independent_alternative,True,3,3,0.0,2.3292534816257544,2.3292534816257544,NONGSA_KABIL

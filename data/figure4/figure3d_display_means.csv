@@ -1,0 +1,29 @@
+lane,region,utility,period,series_id,mean,currency,unit,member_count,member_series_ids,member_suppliers,partial_coverage,conditional_reconstruction,spatial_aggregation
+0,Singapore,electricity,2023–24,SG_E,0.3139803921568661,SGD,SGD/kWh,1,"[""SG_E""]","[""Singapore \u2014 SP regulated""]",False,False,single supplier
+0,Singapore,electricity,2025–26,SG_E,0.3073466960352437,SGD,SGD/kWh,1,"[""SG_E""]","[""Singapore \u2014 SP regulated""]",False,False,single supplier
+0,Singapore,water,2023–24,SG_W,60.99058823529493,SGD,SGD/month,1,"[""SG_W""]","[""PUB""]",False,False,single supplier
+0,Singapore,water,2025–26,SG_W,69.65568281938252,SGD,SGD/month,1,"[""SG_W""]","[""PUB""]",False,False,single supplier
+1,Johor,electricity,2023–24,JH_E,0.2366666666666688,MYR,MYR/kWh,1,"[""JH_E""]","[""Johor \u2014 TNB Peninsular tariff""]",False,False,single supplier
+1,Johor,electricity,2025–26,JH_E,0.2239158100832129,MYR,MYR/kWh,1,"[""JH_E""]","[""Johor \u2014 TNB Peninsular tariff""]",False,False,single supplier
+1,Johor,water,2023–24,JH_W,18.29138166894665,MYR,MYR/month,1,"[""JH_W""]","[""Ranhill SAJ""]",False,False,single supplier
+1,Johor,water,2025–26,JH_W,21.0,MYR,MYR/month,1,"[""JH_W""]","[""Ranhill SAJ""]",False,False,single supplier
+2,Batam,electricity,2023–24,BT_E,1469.095303967161,IDR,IDR/kWh,1,"[""BT_E""]","[""Batam \u2014 PLN Batam""]",False,False,single supplier
+2,Batam,electricity,2025–26,BT_E,1534.0696999999932,IDR,IDR/kWh,1,"[""BT_E""]","[""Batam \u2014 PLN Batam""]",True,False,single supplier
+2,Batam,water,2023–24,BT_W,58300.0,IDR,IDR/month,1,"[""BT_W""]","[""BP Batam / ABH""]",False,True,single supplier
+2,Batam,water,2025–26,BT_W,58300.0,IDR,IDR/month,1,"[""BT_W""]","[""BP Batam / ABH""]",True,True,single supplier
+3,Bangkok,electricity,2023–24,TH_MEA_PEA_electricity,4.6620184678522545,THB,THB/kWh,1,"[""TH_MEA_PEA_electricity""]","[""MEA / PEA residential normal schedule""]",False,False,single supplier
+3,Bangkok,electricity,2025–26,TH_MEA_PEA_electricity,4.250125648556058,THB,THB/kWh,1,"[""TH_MEA_PEA_electricity""]","[""MEA / PEA residential normal schedule""]",False,False,single supplier
+3,Bangkok,water,2023–24,TH_MWA_water,211.85999999999828,THB,THB/month,1,"[""TH_MWA_water""]","[""MWA""]",False,False,single supplier
+3,Bangkok,water,2025–26,TH_MWA_water,211.8599999999992,THB,THB/month,1,"[""TH_MWA_water""]","[""MWA""]",False,False,single supplier
+4,Bangkok–EEC,electricity,2023–24,TH_MEA_PEA_electricity,4.6620184678522545,THB,THB/kWh,1,"[""TH_MEA_PEA_electricity""]","[""MEA / PEA residential normal schedule""]",False,False,single supplier
+4,Bangkok–EEC,electricity,2025–26,TH_MEA_PEA_electricity,4.250125648556058,THB,THB/kWh,1,"[""TH_MEA_PEA_electricity""]","[""MEA / PEA residential normal schedule""]",False,False,single supplier
+4,Bangkok–EEC,water,2023–24,water_equal_supplier_mean,226.48333333333275,THB,THB/month,3,"[""TH_Klaeng_water"", ""TH_MWA_water"", ""TH_PWA_water""]","[""Muang Klaeng"", ""MWA"", ""PWA""]",False,False,equal-weight arithmetic mean of supplier period means
+4,Bangkok–EEC,water,2025–26,water_equal_supplier_mean,226.48333333333315,THB,THB/month,3,"[""TH_Klaeng_water"", ""TH_MWA_water"", ""TH_PWA_water""]","[""Muang Klaeng"", ""MWA"", ""PWA""]",False,False,equal-weight arithmetic mean of supplier period means
+5,Tokyo 23 wards,electricity,2023–24,TK_TEPCO_electricity,30.059973998960015,JPY,JPY/kWh,1,"[""TK_TEPCO_electricity""]","[""TEPCO Kanto selected residential plan""]",True,False,single supplier
+5,Tokyo 23 wards,electricity,2025–26,TK_TEPCO_electricity,32.2633781763828,JPY,JPY/kWh,1,"[""TK_TEPCO_electricity""]","[""TEPCO Kanto selected residential plan""]",True,False,single supplier
+5,Tokyo 23 wards,water,2023–24,TK_Tokyo_water,2816.0,JPY,JPY/month,1,"[""TK_Tokyo_water""]","[""Tokyo""]",False,False,single supplier
+5,Tokyo 23 wards,water,2025–26,TK_Tokyo_water,2816.0,JPY,JPY/month,1,"[""TK_Tokyo_water""]","[""Tokyo""]",False,False,single supplier
+6,Greater Tokyo,electricity,2023–24,TK_TEPCO_electricity,30.059973998960015,JPY,JPY/kWh,1,"[""TK_TEPCO_electricity""]","[""TEPCO Kanto selected residential plan""]",True,False,single supplier
+6,Greater Tokyo,electricity,2025–26,TK_TEPCO_electricity,32.2633781763828,JPY,JPY/kWh,1,"[""TK_TEPCO_electricity""]","[""TEPCO Kanto selected residential plan""]",True,False,single supplier
+6,Greater Tokyo,water,2023–24,water_equal_supplier_mean,3274.6,JPY,JPY/month,5,"[""TK_Akishima_water"", ""TK_Chiba_water"", ""TK_Inzai_water"", ""TK_Nagatogawa_water"", ""TK_Tokyo_water""]","[""Akishima"", ""Chiba"", ""Inzai"", ""Nagatogawa"", ""Tokyo""]",False,False,equal-weight arithmetic mean of supplier period means
+6,Greater Tokyo,water,2025–26,water_equal_supplier_mean,3315.751248164464,JPY,JPY/month,5,"[""TK_Akishima_water"", ""TK_Chiba_water"", ""TK_Inzai_water"", ""TK_Nagatogawa_water"", ""TK_Tokyo_water""]","[""Akishima"", ""Chiba"", ""Inzai"", ""Nagatogawa"", ""Tokyo""]",False,False,equal-weight arithmetic mean of supplier period means

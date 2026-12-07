@@ -1,0 +1,5 @@
+as_of,system,comparison_region_id,stage,comparison_disposition,n_phase_records,nominal_it_mw
+2026-10-15,Greater Tokyo,JP_TOKYO,planned,included_adopted_nominal_or_model_reference,45,1472.58
+2026-10-15,SJB,REG_SJB,planned,included_adopted_nominal_or_model_reference,111,8662.036
+2026-10-15,SJB,REG_SJB,unverified,stage_unverified_kept_separately,1,24.0
+2026-10-15,BMR–EEC,TH_BANGKOK,planned,included_adopted_nominal_or_model_reference,67,3028.9380952380952

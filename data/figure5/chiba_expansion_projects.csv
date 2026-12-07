@@ -1,0 +1,17 @@
+project_id,project_name,provider_id,provider_assignment_tier,approximate_provider_assignment,phase_count,addition_phase_count,water_2026_MLD,water_2030_MLD,water_change_MLD
+T001,AirTrunk TOK1 East Tokyo campus,CHIBA_PREF_WW,split_city_provider_proxy,True,6,5,0.4979999999999999,0.9401579600000005,0.4421579600000006
+T003,MC Digital Realty NRT campus,CHIBA_PREF,potential_service_area_match,False,3,2,0.7644,0.7644,0.0
+T007,STT Tokyo campus / Goodman Business Park,CHIBA_PREF,potential_service_area_match,False,3,2,0.2495999999999999,0.2495999999999999,0.0
+T008,Colt Tokyo Inzai campus,CHIBA_PREF,potential_service_area_match,False,3,2,0.4274399999999999,0.4274399999999999,0.0
+T009,STACK TKY01 Inzai campus,CHIBA_PREF,potential_service_area_match,False,2,2,0.0081237272,0.1404,0.13227627279999998
+T011,Ada Tokyo East 1 / TKE1,CHIBA_PREF,potential_service_area_match,False,4,4,0.0,0.0,0.0
+J025,TY12x xScaleデータセンター,CHIBA_PREF_WW,official_address_town_service_area,False,2,1,0.2808,0.36504,0.08423999999999998
+J026,TY13x xScaleデータセンター,CHIBA_PREF_WW,official_address_town_service_area,False,2,1,0.1404,0.2246399999999999,0.0842399999999999
+J029,ｎｅｔＸＤＣ千葉センター,CHIBA_PREF,potential_service_area_match,False,1,0,0.0468,0.0468,0.0
+J030,ｎｅｔＸＤＣ千葉第２センター,CHIBA_PREF,potential_service_area_match,False,1,0,0.0435239999999999,0.0435239999999999,0.0
+J031,ｎｅｔＸＤＣ千葉第３センター,CHIBA_PREF,potential_service_area_match,False,1,0,0.0748799999999999,0.0748799999999999,0.0
+J042,NTT DATA 千葉ニュータウンビル,CHIBA_PREF,potential_service_area_match,False,1,0,0.0299442,0.0299442,0.0
+J089,千葉データセンター,CHIBA_PREF_WW,project_name_prefecture_proxy,True,1,0,0.0311999999999999,0.0311999999999999,0.0
+J116,千葉情報センター,CHIBA_PREF,potential_service_area_match,False,1,0,0.0773604,0.0773604,0.0
+T034,Google Inzai self-built data center,CHIBA_PREF_WW,split_city_provider_proxy,True,1,0,0.77688,0.77688,0.0
+T062,Colt Tokyo Inzai5,CHIBA_PREF_WW,split_city_provider_proxy,True,2,2,0.0,0.0,0.0

@@ -1,0 +1,10 @@
+system,id,kind,label,longitude,latitude,label_x,label_y,location_reference,evidence_url
+SJB,sedenak,dc,Sedenak DC area,103.4143909,1.7000928,0.065,0.64,SJB_STEP_AREA frozen supply-node area anchor,https://mediadigitaljohor.gov.my/gangguan-bekalan-air-tiada-kaitan-dengan-pembangunan-pusat-data/
+SJB,semangar,facility,Semangar WTP,103.7852638889,1.7390472222,0.63,0.76,SJB_SEMANGAR frozen existing plant complex anchor,https://mediadigitaljohor.gov.my/gangguan-bekalan-air-tiada-kaitan-dengan-pembangunan-pusat-data/
+SJB,sgj,facility,Sungai Johor WTP,103.83116,1.72265,0.59,0.43,Ranhill Sungai Telor site and approximate public facility geotag,https://dewannegeri.johor.gov.my/wp-content/uploads/2025/09/VERBATIM-PERASMIAN-2025-COMBINED.pdf
+SJB,jb,service,Johor Bahru,103.744,1.494,0.29,0.20,Approximate city-area anchor for mixed neighbourhood services,https://dewannegeri.johor.gov.my/wp-content/uploads/2025/09/VERBATIM-PERASMIAN-2025-COMBINED.pdf
+BMR_EEC,bridge,dc,Bridge DC (EWS),100.995,13.443,0.61,0.56,BMR_D_BRIDGE_QHI frozen Khlong Tamru area anchor,https://www.eastwater.com/en/updates/corporate-news/2596/east-water-strengthens-confidence-begins-supplying-water-to-data-centers-in-chonburi
+BMR_EEC,laem,service,Laem Chabang (PWA),100.91,13.080,0.06,0.23,Approximate local service-area anchor near Laem Chabang,https://www.pwa.co.th/news/view/115066
+TOKYO_4,intake,facility,Kioroshi intake,140.16350517,35.84094667,0.71,0.84,Named intake near Tone River corroborated by Mapion facility point,https://www.pref.chiba.lg.jp/suidou/keikaku/suigen/suigen.html
+TOKYO_4,hokuso,facility,Hokuso WTP,140.176788,35.799797,0.70,0.40,TKY_W_HOKUSO official-address geocode,https://www.pref.chiba.lg.jp/suidou/jousui/shisetsu/hokusou.html
+TOKYO_4,newtown,service,Chiba New Town,140.11646,35.80020,0.31,0.61,Chiba New Town Chuo station as regional anchor,https://www.pref.chiba.lg.jp/suidou/souki/zigyougaiyou/ayumi.html

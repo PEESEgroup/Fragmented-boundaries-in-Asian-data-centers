@@ -1,0 +1,2 @@
+geography,metric,start_period,end_period,start_value,end_value,unit,change_percent,source_record_ids,source_ids,source_version,source_url,data_url,encoding,ymin,ymax,district_gdp_observations,causal_effect_identified
+Johor state,real_gdp_overall,2022,2024,142369.692,158348.264,million MYR_constant2015prices,11.223296036912124,"[""PO-JB-O0319"", ""PO-JB-O0333""]",PO-JB-S03,2026-07-01,https://open.dosm.gov.my/data-catalogue/gdp_state_real_supply,https://storage.dosm.gov.my/gdp/gdp_state_real_supply.csv,green dashed vertical line spanning Johor block only,0.9,3.73,False,False

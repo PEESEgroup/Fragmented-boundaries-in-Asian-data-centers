@@ -1,0 +1,7 @@
+region,comparison,start_period,end_period,core_added_mw,noncore_added_mw,total_added_mw_selected,start_core_timing_ambiguity_mw,noncore_share_percent_lower,noncore_share_percent_upper,display_label,basis
+REG_SJB,historical_operating_growth,2023-12-31,2026-10-15,235.62963428908802,1429.35,1664.979634289088,0.0,85.8478969089795,85.8478969089795,85.8%,adopted_nominal_operating_reference
+REG_SJB,reference_future_additions,2026-10-15,2030-12-31,287.70000000000005,6501.221600000001,6788.921600000001,0.0,95.76221354507909,95.76221354507909,95.8%,conditional_reference_release_path
+TH_BANGKOK,historical_operating_growth,2023-12-31,2026-10-15,9.599999999999994,112.96666666666667,122.56666666666666,2.0,92.16752787598585,93.6964335084324,92.2–93.7%,adopted_nominal_operating_reference
+TH_BANGKOK,reference_future_additions,2026-10-15,2030-12-31,111.9,2112.4128571428573,2224.3128571428574,0.0,94.96923287384419,94.96923287384419,95.0%,conditional_reference_release_path
+JP_TOKYO,historical_operating_growth,2023-12-31,2026-10-15,43.88666666666671,260.26666666666654,304.15333333333325,0.0,85.57087433969706,85.57087433969706,85.6%,adopted_nominal_operating_reference
+JP_TOKYO,reference_future_additions,2026-10-15,2030-12-31,107.40000000000003,964.8346666666665,1072.2346666666665,0.0,89.98353594238077,89.98353594238077,90.0%,conditional_reference_release_path

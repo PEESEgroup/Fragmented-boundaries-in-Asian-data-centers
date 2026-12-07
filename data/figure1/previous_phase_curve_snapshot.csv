@@ -1,0 +1,199 @@
+region,year,zone,stage,capacity_MW,label,scenario,component_role,period_is_proxy,capacity_is_estimate,geographic_split_is_estimate
+bangkok,2023.99,core,all,13.541651634397395,Core,,historical_stock,False,False,True
+bangkok,2024.99,core,all,24.515058993305626,Core,,historical_stock,False,False,True
+bangkok,2025.99,core,all,26.3828730118432,Core,,historical_stock,False,False,True
+bangkok,2026.5,core,all,31.285884810504324,Core,,historical_stock,False,False,True
+bangkok,2026.5,core,all,31.285884810504324,Core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,core,all,42.18588481050433,Core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,core,all,98.18588481050433,Core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,core,all,101.68588481050433,Core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,core,all,113.06088481050433,Core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,core,all,124.43588481050433,Core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.5,core,all,31.285884810504324,Core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,core,all,42.18588481050433,Core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,core,all,104.18588481050433,Core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,core,all,123.68588481050433,Core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,core,all,143.18588481050432,Core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,core,all,143.18588481050432,Core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.5,core,all,31.285884810504324,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,core,all,42.18588481050433,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,core,all,134.31088481050432,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,core,all,161.93588481050432,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,core,all,161.93588481050432,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,core,all,161.93588481050432,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2023.99,noncore,all,44.4583483656026,Non-core,,historical_stock,False,False,True
+bangkok,2024.99,noncore,all,80.48494100669437,Non-core,,historical_stock,False,False,True
+bangkok,2025.99,noncore,all,86.6171269881568,Non-core,,historical_stock,False,False,True
+bangkok,2026.5,noncore,all,102.71411518949567,Non-core,,historical_stock,False,False,True
+bangkok,2026.5,noncore,all,102.71411518949567,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,noncore,all,146.21411518949566,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,noncore,all,397.76411518949567,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,noncore,all,499.1066151894957,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,noncore,all,841.7195318561623,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,noncore,all,1200.806948522829,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.5,noncore,all,102.71411518949567,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,noncore,all,146.21411518949566,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,noncore,all,571.4941151894958,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,noncore,all,1158.8305437609242,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,noncore,all,1774.408972332353,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,noncore,all,2215.126972332353,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.5,noncore,all,102.71411518949567,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,noncore,all,146.21411518949566,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,noncore,all,1475.941555665686,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,noncore,all,2348.0109961418766,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,noncore,all,2972.361496141876,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,noncore,all,2972.361496141876,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2023.99,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+bangkok,2024.99,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+bangkok,2025.99,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+bangkok,2026.5,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+bangkok,2026.5,unknown,all,0.0,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,unknown,all,0.0,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,unknown,all,0.0,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,unknown,all,0.0,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,unknown,all,0.0,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,unknown,all,0.0,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.5,unknown,all,0.0,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,unknown,all,0.0,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,unknown,all,0.0,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,unknown,all,0.0,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,unknown,all,0.0,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,unknown,all,0.0,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.5,unknown,all,0.0,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2026.99,unknown,all,0.0,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2027.99,unknown,all,0.0,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2028.99,unknown,all,0.0,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2029.99,unknown,all,0.0,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+bangkok,2030.99,unknown,all,0.0,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+corridor,2023.99,singapore,all,973.0,Singapore (core),,historical_stock,True,False,False
+corridor,2024.99,singapore,all,1016.0,Singapore (core),,historical_stock,True,False,False
+corridor,2025.99,singapore,all,1043.0,Singapore (core),,historical_stock,True,False,False
+corridor,2026.5,singapore,all,1068.0,Singapore (core),,historical_stock,False,False,False
+corridor,2026.5,singapore,all,1068.0,Singapore (core),slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,singapore,all,1075.5,Singapore (core),slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2027.99,singapore,all,1140.5,Singapore (core),slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2028.99,singapore,all,1165.5,Singapore (core),slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2029.99,singapore,all,1193.85,Singapore (core),slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2030.99,singapore,all,1241.45,Singapore (core),slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.5,singapore,all,1068.0,Singapore (core),reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,singapore,all,1075.5,Singapore (core),reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2027.99,singapore,all,1140.5,Singapore (core),reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2028.99,singapore,all,1214.1,Singapore (core),reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2029.99,singapore,all,1295.7,Singapore (core),reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2030.99,singapore,all,1355.7,Singapore (core),reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.5,singapore,all,1068.0,Singapore (core),accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,singapore,all,1075.5,Singapore (core),accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2027.99,singapore,all,1209.35,Singapore (core),accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2028.99,singapore,all,1349.95,Singapore (core),accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2029.99,singapore,all,1434.95,Singapore (core),accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2030.99,singapore,all,1434.95,Singapore (core),accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2023.99,johor,all,94.0,Johor,,historical_stock,True,False,False
+corridor,2024.99,johor,all,401.0,Johor,,historical_stock,True,False,False
+corridor,2025.99,johor,all,897.0,Johor,,historical_stock,True,False,False
+corridor,2026.5,johor,all,1110.0,Johor,,historical_stock,False,False,False
+corridor,2026.5,johor,all,1110.0,Johor,slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,johor,all,1174.0,Johor,slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2027.99,johor,all,2102.0,Johor,slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2028.99,johor,all,2339.64,Johor,slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2029.99,johor,all,3084.228775,Johor,slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2030.99,johor,all,3896.1745600000004,Johor,slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.5,johor,all,1110.0,Johor,reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,johor,all,1174.0,Johor,reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2027.99,johor,all,2492.24,Johor,reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2028.99,johor,all,3778.6779,Johor,reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2029.99,johor,all,5170.58496,Johor,reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2030.99,johor,all,6439.2216,Johor,reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.5,johor,all,1110.0,Johor,accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,johor,all,1174.0,Johor,accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2027.99,johor,all,4463.127025,Johor,accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2028.99,johor,all,6444.995359999999,Johor,accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2029.99,johor,all,8242.2306,Johor,accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2030.99,johor,all,8242.2306,Johor,accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2023.99,batam,all,32.5,Batam,,historical_stock,True,True,False
+corridor,2024.99,batam,all,37.75,Batam,,historical_stock,True,True,False
+corridor,2025.99,batam,all,43.0,Batam,,historical_stock,True,False,False
+corridor,2026.5,batam,all,82.0,Batam,,historical_stock,False,False,False
+corridor,2026.5,batam,all,82.0,Batam,slow,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,batam,all,120.0,Batam,slow,scenario_stock_plus_released_additions,False,True,False
+corridor,2027.99,batam,all,384.0,Batam,slow,scenario_stock_plus_released_additions,False,True,False
+corridor,2028.99,batam,all,392.4,Batam,slow,scenario_stock_plus_released_additions,False,True,False
+corridor,2029.99,batam,all,605.375,Batam,slow,scenario_stock_plus_released_additions,False,True,False
+corridor,2030.99,batam,all,787.2,Batam,slow,scenario_stock_plus_released_additions,False,True,False
+corridor,2026.5,batam,all,82.0,Batam,reference,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,batam,all,120.0,Batam,reference,scenario_stock_plus_released_additions,False,True,False
+corridor,2027.99,batam,all,398.4,Batam,reference,scenario_stock_plus_released_additions,False,True,False
+corridor,2028.99,batam,all,763.5,Batam,reference,scenario_stock_plus_released_additions,False,True,False
+corridor,2029.99,batam,all,1075.2,Batam,reference,scenario_stock_plus_released_additions,False,True,False
+corridor,2030.99,batam,all,1254.0,Batam,reference,scenario_stock_plus_released_additions,False,True,False
+corridor,2026.5,batam,all,82.0,Batam,accelerated,scenario_stock_plus_released_additions,False,False,False
+corridor,2026.99,batam,all,120.0,Batam,accelerated,scenario_stock_plus_released_additions,False,True,False
+corridor,2027.99,batam,all,921.625,Batam,accelerated,scenario_stock_plus_released_additions,False,True,False
+corridor,2028.99,batam,all,1363.2,Batam,accelerated,scenario_stock_plus_released_additions,False,True,False
+corridor,2029.99,batam,all,1616.5,Batam,accelerated,scenario_stock_plus_released_additions,False,True,False
+corridor,2030.99,batam,all,1616.5,Batam,accelerated,scenario_stock_plus_released_additions,False,True,False
+tokyo,2023.99,core,all,320.60602835996684,Core,,historical_stock,False,False,True
+tokyo,2024.99,core,all,354.28837375187,Core,,historical_stock,False,False,True
+tokyo,2025.99,core,all,367.6989371949425,Core,,historical_stock,False,False,True
+tokyo,2026.5,core,all,435.68737511563586,Core,,historical_stock,False,False,True
+tokyo,2026.5,core,all,435.6873751156359,Core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,core,all,435.6873751156359,Core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,core,all,441.6873751156359,Core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,core,all,486.6873751156359,Core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,core,all,490.8873751156359,Core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,core,all,532.087375115636,Core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.5,core,all,435.6873751156359,Core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,core,all,435.6873751156359,Core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,core,all,441.6873751156359,Core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,core,all,493.8873751156359,Core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,core,all,513.087375115636,Core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,core,all,543.087375115636,Core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.5,core,all,435.6873751156359,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,core,all,435.6873751156359,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,core,all,451.8873751156359,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,core,all,524.087375115636,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,core,all,524.087375115636,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,core,all,554.087375115636,Core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2023.99,noncore,all,707.3939716400331,Non-core,,historical_stock,False,False,True
+tokyo,2024.99,noncore,all,781.7116262481301,Non-core,,historical_stock,False,False,True
+tokyo,2025.99,noncore,all,811.3010628050575,Non-core,,historical_stock,False,False,True
+tokyo,2026.5,noncore,all,961.3126248843641,Non-core,,historical_stock,False,False,True
+tokyo,2026.5,noncore,all,961.3126248843643,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,noncore,all,1039.3126248843641,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,noncore,all,1137.4792915510309,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,noncore,all,1191.2392915510309,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,noncore,all,1301.261791551031,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,noncore,all,1403.461791551031,Non-core,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.5,noncore,all,961.3126248843643,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,noncore,all,1039.3126248843641,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,noncore,all,1229.639291551031,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,noncore,all,1418.249291551031,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,noncore,all,1593.449291551031,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,noncore,all,1770.4992915510306,Non-core,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.5,noncore,all,961.3126248843643,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,noncore,all,1039.3126248843641,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,noncore,all,1535.2367915510308,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,noncore,all,1783.4367915510306,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,noncore,all,2005.9242915510308,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,noncore,all,2034.2576248843643,Non-core,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2023.99,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+tokyo,2024.99,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+tokyo,2025.99,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+tokyo,2026.5,unknown,all,0.0,Core status unresolved,,historical_stock,False,False,True
+tokyo,2026.5,unknown,all,0.0,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,unknown,all,0.1,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,unknown,all,5.22,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,unknown,all,5.22,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,unknown,all,39.422000000000004,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,unknown,all,87.6548,Core status unresolved,slow,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.5,unknown,all,0.0,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,unknown,all,0.1,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,unknown,all,5.22,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,unknown,all,63.852,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,unknown,all,146.5368,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,unknown,all,215.748,Core status unresolved,reference,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.5,unknown,all,0.0,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2026.99,unknown,all,0.1,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2027.99,unknown,all,88.282,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2028.99,unknown,all,205.4188,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2029.99,unknown,all,303.468,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True
+tokyo,2030.99,unknown,all,303.468,Core status unresolved,accelerated,scenario_stock_plus_released_additions,False,False,True

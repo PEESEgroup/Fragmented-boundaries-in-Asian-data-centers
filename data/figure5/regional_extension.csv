@@ -1,0 +1,41 @@
+system,basis,unit,scenario,base_demand,supply_before_shock,supply_loss,added_shared_demand,system_balance,power_reserve_pct,supply_added_to_restore_3pct,shock_at_zero_balance,proportional_household_unserved_pct,ideal_household_priority_unserved_pct,plant_output_shortfall_pct,treatment_recovery,household_segment_raw_water_unserved_proportional,household_segment_raw_water_unserved_priority,required_residual_headroom
+Tokyo power-system area,2025-08-05 14:00–15:00 JST,MW,baseline,57030,63630,0,0,6600,11.57285639,0,6600,0.0,0,,,,,
+Tokyo power-system area,2025-08-05 14:00–15:00 JST,MW,end_average_proxy,57030,63630,0,473.41634195,6126.58365805,10.65429508,0,6126.58365805,0.0,0,,,,,
+Tokyo power-system area,2025-08-05 14:00–15:00 JST,MW,end_rated_proxy,57030,63630,0,800.2009632,5799.7990368,10.02901415,0,5799.7990368,0.0,0,,,,,
+Tokyo power-system area,2025-08-05 14:00–15:00 JST,MW,baseline,57030,63630,1200,0,5400,9.46870068,0,6600,0.0,0,,,,,
+Tokyo power-system area,2025-08-05 14:00–15:00 JST,MW,end_average_proxy,57030,63630,1200,473.41634195,4926.58365805,8.56746255,0,6126.58365805,0.0,0,,,,,
+Tokyo power-system area,2025-08-05 14:00–15:00 JST,MW,end_rated_proxy,57030,63630,1200,800.2009632,4599.7990368,7.95397381,0,5799.7990368,0.0,0,,,,,
+Tokyo power-system area,2026-07-22 14:00–15:00 JST,MW,baseline,56420,58270,0,0,1850,3.27897909,0,1850,0.0,0,,,,,
+Tokyo power-system area,2026-07-22 14:00–15:00 JST,MW,end_average_proxy,56420,58270,0,473.41634195,1376.58365805,2.4195834,330.21883221,1376.58365805,0.0,0,,,,,
+Tokyo power-system area,2026-07-22 14:00–15:00 JST,MW,end_rated_proxy,56420,58270,0,800.2009632,1049.7990368,1.83466506,666.8069921,1049.7990368,0.0,0,,,,,
+Tokyo power-system area,2026-07-22 14:00–15:00 JST,MW,baseline,56420,58270,1200,0,650,1.15207373,1042.6,1850,0.0,0,,,,,
+Tokyo power-system area,2026-07-22 14:00–15:00 JST,MW,end_average_proxy,56420,58270,1200,473.41634195,176.58365805,0.31037626,1530.21883221,1376.58365805,0.0,0,,,,,
+Tokyo power-system area,2026-07-22 14:00–15:00 JST,MW,end_rated_proxy,56420,58270,1200,800.2009632,-150.2009632,-0.26249639,1866.8069921,1049.7990368,0.26249639,0,,,,,
+Chiba prefectural water utility,FY2025,ML/day,baseline,1019.459,1266,0.0,0,246.541,,,246.541,0.0,,,,,,
+Chiba prefectural water utility,FY2025,ML/day,one_new_inzai_scale_site,1019.459,1266,0.0,0.98109577,245.55990423,,,245.55990423,0.0,,,,,,
+Chiba prefectural water utility,FY2025,ML/day,baseline,1019.459,1266,126.6,0,119.941,,,246.541,0.0,,,,,,
+Chiba prefectural water utility,FY2025,ML/day,one_new_inzai_scale_site,1019.459,1266,126.6,0.98109577,118.95990423,,,245.55990423,0.0,,,,,,
+Chiba prefectural water utility,FY2025,ML/day,baseline,1019.459,1266,253.2,0,-6.659,,,246.541,0.65318958,,,,,,
+Chiba prefectural water utility,FY2025,ML/day,one_new_inzai_scale_site,1019.459,1266,253.2,0.98109577,-7.64009577,,,245.55990423,0.74870596,,,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,baseline,60.0,75.0,0.0,0.0,15.0,,,15.0,,,0.0,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,reference_nava_portfolio,60.0,75.0,0.0,1.4423214,13.5576786,,,13.5576786,,,0.0,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,damac_request_low,60.0,75.0,0.0,7.5,7.5,,,7.5,,,0.0,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,damac_request_high,60.0,75.0,0.0,20.0,-5.0,,,-5.0,,,6.25,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,baseline,60.0,75.0,7.5,0.0,7.5,,,15.0,,,0.0,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,reference_nava_portfolio,60.0,75.0,7.5,1.4423214,6.0576786,,,13.5576786,,,0.0,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,damac_request_low,60.0,75.0,7.5,7.5,0.0,,,7.5,,,0.0,,,,
+"Nava Nakorn industrial water plant, Pathum Thani",2025 circular capacity and utilization,ML/day,damac_request_high,60.0,75.0,7.5,20.0,-12.5,,,-5.0,,,15.625,,,,
+East Water EEC raw-water network,CY2025 average distribution,ML/day,baseline,542.71232877,542.71232877,54.27123288,0.0,-54.27123288,,,,,,,1.0,16.82408219,0,
+East Water EEC raw-water network,CY2025 average distribution,ML/day,bdc_reference_100pct_recovery,542.71232877,542.71232877,54.27123288,1.33255079,-55.60378367,,,,,,,1.0,17.19495324,0,
+East Water EEC raw-water network,CY2025 average distribution,ML/day,bdc_reference_90pct_recovery,542.71232877,542.71232877,54.27123288,1.48061199,-55.75184486,,,,,,,0.9,17.23604902,0,
+East Water EEC raw-water network,CY2025 average distribution,ML/day,bdc_contract_ceiling_100pct_recovery,542.71232877,542.71232877,54.27123288,9.04109589,-63.31232877,,,,,,,1.0,19.30521453,0,
+East Water EEC raw-water network,CY2025 average distribution,ML/day,bdc_contract_ceiling_90pct_recovery,542.71232877,542.71232877,54.27123288,10.0456621,-64.31689498,,,,,,,0.9,19.57588575,0,
+Chonburi shared upstream raw-water interface,BDC supply agreement and May 2026 commencement,ML/day,shared_feedwater_0%_treatment_recovery_100%,,,,0.0,,,,,,,,,,,0.0
+Chonburi shared upstream raw-water interface,BDC supply agreement and May 2026 commencement,ML/day,shared_feedwater_0%_treatment_recovery_90%,,,,0.0,,,,,,,,,,,0.0
+Chonburi shared upstream raw-water interface,BDC supply agreement and May 2026 commencement,ML/day,shared_feedwater_50%_treatment_recovery_100%,,,,4.52054795,,,,,,,,,,,4.52054795
+Chonburi shared upstream raw-water interface,BDC supply agreement and May 2026 commencement,ML/day,shared_feedwater_50%_treatment_recovery_90%,,,,5.02283105,,,,,,,,,,,5.02283105
+Chonburi shared upstream raw-water interface,BDC supply agreement and May 2026 commencement,ML/day,shared_feedwater_100%_treatment_recovery_100%,,,,9.04109589,,,,,,,,,,,9.04109589
+Chonburi shared upstream raw-water interface,BDC supply agreement and May 2026 commencement,ML/day,shared_feedwater_100%_treatment_recovery_90%,,,,10.0456621,,,,,,,,,,,10.0456621
+Chonburi shared grid interface,NTT Bangkok4 100 MW PPA used as project-scale benchmark,MW,0_MW_still_drawn_from_shared_grid,,,,0,,,,,,,,,,,0
+Chonburi shared grid interface,NTT Bangkok4 100 MW PPA used as project-scale benchmark,MW,50_MW_still_drawn_from_shared_grid,,,,50,,,,,,,,,,,50
+Chonburi shared grid interface,NTT Bangkok4 100 MW PPA used as project-scale benchmark,MW,100_MW_still_drawn_from_shared_grid,,,,100,,,,,,,,,,,100

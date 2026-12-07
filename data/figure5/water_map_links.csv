@@ -1,0 +1,7 @@
+system,source,target,evidence,qualifier
+SJB,semangar,sedenak,https://mediadigitaljohor.gov.my/gangguan-bekalan-air-tiada-kaitan-dengan-pembangunan-pusat-data/,Named industrial-area service. Site-level allocation is unspecified.
+SJB,sgj,jb,https://dewannegeri.johor.gov.my/wp-content/uploads/2025/09/VERBATIM-PERASMIAN-2025-COMBINED.pdf,Reported mixed domestic and industrial service. The point represents the city area.
+BMR_EEC,east_water,bridge,https://www.eastwater.com/en/updates/corporate-news/2507/eastwater-stecon-utilities-ews-partners-with-bridge-data-centres-bdc-for-the-construction-of-industrial-water-production-and-distribution-to-data-center-operators-in-chon-buri,East Water raw supply to EWS for Bridge DC. The origin indicates a supplier rather than a physical facility.
+BMR_EEC,east_water,laem,https://www.pwa.co.th/news/view/115066,East Water raw supply to PWA recorded in May 2024. The origin indicates a supplier rather than a physical facility.
+TOKYO_4,intake,hokuso,https://www.pref.chiba.lg.jp/suidou/keikaku/suigen/suigen.html,Named intake and treatment plant connection.
+TOKYO_4,hokuso,newtown,https://www.pref.chiba.lg.jp/suidou/souki/zigyougaiyou/ayumi.html,Named treatment system and broad public service area.
